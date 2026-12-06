@@ -1,19 +1,19 @@
 {
-  "raw_rows": 28463,
-  "raw_markets": 226,
+  "raw_rows": 29544,
+  "raw_markets": 227,
   "raw_commodities": 51,
-  "raw_period": "2006-01 to 2026-09",
-  "rows_in_scope": 9521,
+  "raw_period": "2006-01 to 2026-11",
+  "rows_in_scope": 9816,
   "rows_unit_unparsed": 0,
   "markets_merged": 6,
   "merged_pairs": [
     {
-      "market": "Marigat (Baringo)",
-      "market_canon": "Marigat town (Baringo)"
-    },
-    {
       "market": "Lodwar town",
       "market_canon": "Lodwar (Turkana)"
+    },
+    {
+      "market": "Marigat (Baringo)",
+      "market_canon": "Marigat town (Baringo)"
     },
     {
       "market": "Garissa",
@@ -32,12 +32,12 @@
       "market_canon": "Mandera"
     }
   ],
-  "series_before_filter": 625,
+  "series_before_filter": 630,
   "outliers_dropped": 3,
-  "series_kept": 67,
-  "series_short": 558,
-  "observations_kept": 5386,
+  "series_kept": 68,
+  "series_short": 562,
+  "observations_kept": 5530,
   "markets_kept": 30,
-  "kept_period": "2006-01 to 2026-09",
+  "kept_period": "2006-01 to 2026-11",
   "markets_without_county": []
 }
